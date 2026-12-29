@@ -964,7 +964,19 @@ The lab is intentionally dense. Do not judge release performance from every lab 
 - Existing saves can retain old script property data. Test script/property changes carefully.
 - If your mod depends on Divine Logic, list Divine Logic and SKSE as requirements.
 
+- Existing v1.2.0 dependent plugins can continue to use `DivineLogic.esm` as their master. The framework filename and FormIDs are unchanged.
+- The Papyrus API version remains `1.2.0`; `getModVersion()` reports the installed framework release version (`1.2.1`).
+
 ## Changelog
+
+### v1.2.1
+
+- Removed an unintended deleted base record affecting Riften gate guard dialogue.
+- Removed 11 additional unrelated vanilla record overrides from the framework plugin.
+- Preserved the existing camera actor override, framework FormIDs and stable master filename.
+- Applied the same cleanup to the development ESP and release ESM.
+- Updated `DivineLogicAPI.getModVersion()` to `1.2.1` while retaining API version `1.2.0`.
+- Verified both plugins with xEdit's Check for Errors and tested the framework in the Divine Laboratory.
 
 ### v1.2.0
 

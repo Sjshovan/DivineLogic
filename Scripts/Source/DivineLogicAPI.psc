@@ -42,7 +42,7 @@ endFunction
 
 ; Get the current mod version
 string function getModVersion() global
-    return "1.2.0"
+    return "1.2.1"
 endFunction
 
 ; Get the string used to create signal mod events
